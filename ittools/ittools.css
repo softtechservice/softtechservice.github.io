@@ -1,0 +1,314 @@
+.ittools {
+  --paper: #f7f6fc;
+  --ink: #211938;
+  --muted: #534b68;
+  --line: #ded9eb;
+  --tint: #ebe5fc;
+  --display: system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+.ittools .button {
+  background: #352768;
+}
+
+.ittools .button:hover {
+  background: #493881;
+}
+
+.ittools .button--line {
+  background: transparent;
+  border-color: #b4a8cd;
+  color: var(--ink);
+}
+
+.ittools .button--line:hover {
+  background: #ece7fa;
+  border-color: #6a559f;
+}
+
+.it-hero {
+  grid-template-columns: .91fr 1.09fr;
+  padding-top: clamp(12px, 2vw, 28px);
+}
+
+.it-hero-copy {
+  background: #ece8f9;
+}
+
+.it-platform {
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.25;
+  margin-bottom: 4px;
+}
+
+.it-hero-copy h1 {
+  max-width: 10ch;
+  text-wrap: balance;
+}
+
+.it-hero-copy > p {
+  font-size: 1.0625rem;
+  max-width: 43ch;
+}
+
+.it-stage {
+  position: relative;
+  min-width: 0;
+  min-height: clamp(390px, 43vw, 560px);
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 24px;
+  background: radial-gradient(ellipse at 82% 24%, #623e9c, transparent 69%),
+              linear-gradient(135deg, #181531, #302256);
+}
+
+.it-stage::before,
+.it-stage::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  border: 1px solid #e2d1ff3c;
+  aspect-ratio: 1;
+  width: 96%;
+  left: 13%;
+  top: -8%;
+}
+
+.it-stage::after {
+  width: 82%;
+  left: 20%;
+  top: 1%;
+}
+
+.it-screen {
+  position: absolute;
+  border-radius: clamp(14px, 2vw, 23px);
+  border: 3px solid #b5a6e5;
+  background: #19152c;
+  box-shadow: 0 16px 40px #110c2b80;
+}
+
+.it-screen--library {
+  z-index: 1;
+  width: min(42%, 228px);
+  left: 16%;
+  top: 50%;
+  transform: translateY(-50%) rotate(-6deg);
+}
+
+.it-screen--qr {
+  width: min(34%, 183px);
+  right: 13%;
+  top: 50%;
+  transform: translateY(-50%) rotate(8deg);
+}
+
+.it-tools-section {
+  padding-block: clamp(48px, 6.6vw, 92px);
+}
+
+.it-tools-section h2,
+.it-privacy-cta h2 {
+  font-size: clamp(1.7rem, 3.2vw, 2.8rem);
+  text-wrap: balance;
+}
+
+.it-tool-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  margin: 25px 0 0;
+  list-style: none;
+}
+
+.it-tool-grid li {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  padding: clamp(19px, 2.2vw, 27px);
+}
+
+.it-tool-grid li::before {
+  content: "";
+  width: 30px;
+  height: 5px;
+  margin-bottom: 3px;
+  border-radius: 4px;
+  background: #876cc4;
+}
+
+.it-tool-grid li:nth-child(3n + 2)::before {
+  background: #39816e;
+}
+
+.it-tool-grid h3 {
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+}
+
+.it-tool-grid p,
+.it-privacy-cta p {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.it-privacy-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: #e9e3f8;
+  padding: clamp(23px, 4vw, 45px);
+  border-radius: 21px;
+}
+
+.it-privacy-cta p {
+  margin-top: 10px;
+}
+
+.it-policy {
+  max-width: 1040px;
+}
+
+.it-policy-intro {
+  margin-block: clamp(16px, 3.5vw, 45px) 25px;
+  padding: clamp(24px, 5vw, 58px);
+  background: linear-gradient(120deg, #251c49, #49357c);
+  color: #fff;
+  border-radius: 24px;
+}
+
+.it-policy-intro h1 {
+  font-size: clamp(2rem, 6.5vw, 4.1rem);
+  margin-block: 15px 14px;
+}
+
+.it-policy-intro p {
+  max-width: 66ch;
+  color: #f0e9fe;
+  font-size: 1.0625rem;
+}
+
+.it-policy-intro .it-effective {
+  font-size: .9rem;
+  margin-top: 16px;
+}
+
+.it-package {
+  overflow-wrap: anywhere;
+}
+
+.it-policy-layout {
+  display: grid;
+  grid-template-columns: minmax(164px, .32fr) minmax(0, 1fr);
+  gap: clamp(16px, 3vw, 36px);
+  align-items: start;
+}
+
+.it-policy-nav {
+  position: sticky;
+  top: 90px;
+  display: grid;
+  gap: 6px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 13px;
+  background: #ece8f8;
+}
+
+.it-policy-nav a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  font-size: .9rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.it-policy-nav a:hover {
+  background: #e1d8f4;
+  text-decoration: underline;
+}
+
+.it-policy-content {
+  border: 1px solid var(--line);
+  background: var(--white);
+  border-radius: 16px;
+  padding: clamp(19px, 3.5vw, 42px);
+  font-size: 1rem;
+  line-height: 1.67;
+  overflow-wrap: anywhere;
+}
+
+.it-policy-content section + section {
+  margin-top: 31px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+
+.it-policy-content h2 {
+  font-size: clamp(1.35rem, 3vw, 1.86rem);
+  margin-bottom: 11px;
+}
+
+.it-policy-content p + p,
+.it-policy-content li + li {
+  margin-top: 12px;
+}
+
+.it-policy-content ul {
+  margin-block: 11px 0;
+  padding-inline-start: 1.25rem;
+}
+
+.it-policy-content a {
+  color: #4d347c;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.it-policy-content a:hover {
+  color: #291950;
+}
+
+@media (max-width: 925px) {
+  .it-screen--library { left: 12%; }
+  .it-screen--qr { right: 9%; }
+}
+
+@media (max-width: 800px) {
+  .it-hero { grid-template-columns: 1fr; }
+  .it-hero-copy h1 { max-width: 13ch; }
+  .it-screen--library { left: 22%; width: min(41%, 160px); }
+  .it-screen--qr { right: 21%; width: min(32%, 125px); }
+  .it-stage { min-height: 405px; }
+  .it-tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .it-policy-layout { grid-template-columns: 1fr; }
+  .it-policy-nav { position: static; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 480px) {
+  .ittools .nav-links a { font-size: .875rem; }
+  .ittools .nav .button { font-size: .875rem; }
+  .it-stage { min-height: clamp(325px, 92vw, 405px); border-radius: 17px; }
+  .it-screen--library { left: 15%; }
+  .it-screen--qr { right: 11%; }
+  .it-tool-grid { grid-template-columns: 1fr; }
+  .it-policy-intro { border-radius: 17px; }
+}
+
+@media (max-width: 340px) {
+  .it-policy-nav { grid-template-columns: 1fr; }
+}
