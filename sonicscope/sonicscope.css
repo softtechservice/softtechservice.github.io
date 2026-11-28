@@ -1,0 +1,152 @@
+.sonicscope {
+  --paper: #f1f6f6;
+  --line: #cbdddc;
+  --ink: #102229;
+  --muted: #41585d;
+  --sonic-accent: #06665f;
+  background: var(--paper);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.sonic-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.75rem, 5vw, 5rem);
+  align-items: center;
+  padding-block: clamp(2rem, 6vw, 4.5rem);
+}
+
+.sonic-hero h1 {
+  font-size: clamp(2.8rem, 5.6vw, 5.6rem);
+  line-height: 1.02;
+  margin-block: 1.4rem 1rem;
+  max-width: 12ch;
+}
+
+.sonic-hero-copy > p,
+.sonic-information p {
+  color: var(--muted);
+  line-height: 1.6;
+  font-size: 1.125rem;
+  max-width: 48ch;
+  margin-bottom: 1.3rem;
+}
+
+.sonic-platform {
+  color: var(--sonic-accent);
+  font-size: .9rem;
+  font-weight: 650;
+}
+
+.sonicscope .sonic-primary { background: var(--sonic-accent); border-color: var(--sonic-accent); color: #fff; }
+.sonicscope .sonic-primary:hover { background: #03483f; border-color: #03483f; }
+
+.sonic-stage {
+  isolation: isolate;
+  position: relative;
+  margin: 0;
+  min-height: 27rem;
+  aspect-ratio: 1.05;
+  overflow: hidden;
+  border-radius: 1.6rem;
+  background: #07121d url("feature.webp") center / cover no-repeat;
+}
+
+.sonic-stage::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(115deg, #07121d40, #07121d9c);
+}
+
+.sonic-screen {
+  position: absolute;
+  width: 38%;
+  height: auto;
+  border: .32rem solid #15262f;
+  border-radius: clamp(.8rem, 2vw, 1.35rem);
+  box-shadow: 0 1rem 2.5rem #020710a8;
+}
+
+.sonic-screen--meter { left: 16%; top: 8%; z-index: 1; }
+.sonic-screen--spectrum { left: 47%; top: 18%; width: 35%; }
+
+.sonic-features { padding-bottom: 2rem; }
+.sonic-features h2,
+.sonic-information h2 { margin-bottom: .8rem; letter-spacing: -.025em; }
+
+.sonic-feature-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .8rem;
+  padding: 0;
+  margin: 1.3rem 0 0;
+}
+
+.sonic-feature-grid li {
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: clamp(1rem, 3vw, 1.6rem);
+  background: #fff;
+}
+
+.sonic-feature-grid h3 { font-size: 1.3rem; margin-bottom: .45rem; }
+.sonic-feature-grid p { color: var(--muted); line-height: 1.55; }
+
+.sonic-information {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.2rem, 4vw, 4rem);
+  padding-block: 1.8rem 0;
+  border-top: 1px solid var(--line);
+}
+.sonic-information p { font-size: 1rem; }
+.sonic-information a { color: var(--sonic-accent); }
+
+.sonic-policy { padding-top: clamp(1.25rem, 4vw, 3rem); }
+.sonic-policy-intro {
+  background: #0a202a;
+  color: #fff;
+  border-radius: 1.4rem;
+  padding: clamp(1.3rem, 5vw, 3rem);
+}
+.sonic-policy-intro h1 { margin-block: .8rem; font-size: clamp(2.1rem, 5vw, 3.8rem); }
+.sonic-policy-intro p { max-width: 63ch; line-height: 1.55; }
+.sonic-policy-intro code { overflow-wrap: anywhere; }
+.sonic-policy-intro .sonic-effective { color: #a9d7d2; margin-top: .8rem; }
+
+.sonic-policy-layout {
+  display: grid;
+  grid-template-columns: minmax(10rem, 1fr) minmax(0, 3fr);
+  gap: clamp(1.1rem, 4vw, 3rem);
+  margin-top: 1.5rem;
+  align-items: start;
+}
+.sonic-policy-nav,
+.sonic-policy-content {
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #fff;
+}
+.sonic-policy-nav { display: grid; padding: .85rem; }
+.sonic-policy-nav a { padding: .5rem; }
+.sonic-policy-content { padding: clamp(1.1rem, 4vw, 2.5rem); }
+.sonic-policy-content section { scroll-margin-top: 6.5rem; }
+.sonic-policy-content section + section { border-top: 1px solid var(--line); margin-top: 1.5rem; padding-top: 1.5rem; }
+.sonic-policy-content h2 { font-size: clamp(1.35rem, 3vw, 1.8rem); margin-bottom: .65rem; }
+.sonic-policy-content p { font-size: 1rem; line-height: 1.65; }
+.sonic-policy-content p + p { margin-top: .8rem; }
+.sonic-policy a { color: var(--sonic-accent); text-decoration: underline; text-underline-offset: .15em; }
+
+@media (max-width: 780px) {
+  .sonic-hero { grid-template-columns: 1fr; }
+  .sonic-stage { min-height: 0; aspect-ratio: 1.04; }
+  .sonic-policy-layout { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 520px) {
+  .sonic-feature-grid, .sonic-information { grid-template-columns: 1fr; }
+  .sonicscope .nav .button { white-space: normal; text-align: center; }
+}
