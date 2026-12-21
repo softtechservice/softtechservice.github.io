@@ -11,7 +11,7 @@ if (catalogue) {
   const records = cards.map((card) => ({
     card,
     category: card.dataset.category,
-    text: normalize(`${card.textContent} ${card.dataset.search}`),
+    text: normalize(`${card.querySelector('.app-details').textContent} ${card.dataset.search}`),
   }));
   let category = 'all';
 

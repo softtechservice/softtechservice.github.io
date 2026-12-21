@@ -34,11 +34,14 @@ stay online even for products that are not currently published.
 
 | Type | Source |
 |---|---|
-| `.png` | The official Play Store icon, downloaded at 256 px |
-| `.svg` | Generated icon for products not yet on Play, using that product page's own brand colours |
+| `.webp` | Official Google Play listing icon at 256 × 256 px |
+| `.png`, `.svg` | Local artwork for other products and older asset URLs |
 
-The SVGs are produced by a small script; both types render identically in the grid
-(same squircle, size and shadow), so the catalogue looks consistent.
+For each published app, check the developer ID and privacy policy URL on Google Play.
+Use the listing name and the same local icon in the homepage catalogue, product page
+and related app cards. Match the catalogue's Google Play link to the product page
+button and its `MobileApplication` fields `installUrl` and `sameAs`. Keep the app name
+linked to its local page so visitors can still find support and privacy information.
 
 ## Design system
 

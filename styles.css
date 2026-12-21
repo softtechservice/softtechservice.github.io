@@ -177,6 +177,22 @@ section[id], footer[id] { scroll-margin-top: 96px; }
 .product-name { flex: 1; min-width: 0; font: 700 1.03rem/1.15 var(--display); letter-spacing: -.03em; }
 .product-name small { margin-top: 5px; font-family: var(--body); letter-spacing: 0; }
 .catalogue-card .launch { width: 32px; }
+.catalogue .catalogue-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.catalogue .catalogue-card {
+  position: relative; flex-direction: column; align-items: start; gap: 0;
+  padding: 16px 16px 5px; cursor: pointer;
+}
+.app-details { display: flex; align-items: start; gap: 12px; width: 100%; }
+.app-details::after { content: ""; position: absolute; inset: 0; border-radius: 13px; }
+.app-details .product-name { font-size: 1.06rem; overflow-wrap: anywhere; }
+.app-details .product-name small { line-height: 1.45; font-weight: 400; font-size: .88rem; }
+.store-link {
+  position: relative; display: inline-flex; align-items: center; gap: 4px;
+  min-height: 44px; margin: auto 0 0 66px; font-size: .82rem; font-weight: 650;
+}
+.store-link .icon { width: 1rem; height: 1rem; }
+.app-details:hover .product-name, .store-link:hover { color: #265f34; }
+.store-link:hover { text-decoration: underline; text-underline-offset: .2em; }
 .empty { display: grid; justify-items: start; gap: 14px; padding-block: 24px; }
 .service-grid { display: grid; grid-template-columns: .95fr 1.2fr; gap: clamp(25px, 6vw, 100px); }
 .service-intro p, .contact-intro p { margin-block: 16px; color: var(--muted); max-width: 38ch; }
@@ -382,6 +398,8 @@ section[id], footer[id] { scroll-margin-top: 96px; }
   .catalogue-grid { gap: 6px; }
   .catalogue-card { padding: 9px; min-height: 72px; gap: 7px; }
   .catalogue-card .app-icon { width: 36px; border-radius: 8px; }
+  .app-details .app-icon { width: 44px; border-radius: 10px; }
+  .store-link { margin-left: 56px; }
   .catalogue-card .launch { display: none; }
   .product-name { font-size: .93rem; overflow-wrap: anywhere; }
   .product-name small { font-size: .68rem; }
