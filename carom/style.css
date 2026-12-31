@@ -1,0 +1,40 @@
+@font-face{font-family:Lilita;src:url(lilitaone.ttf);font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--amber:#ffd060;--mint:#6de7d8}
+body{margin:0;background:#03191e;color:#fff9f0;font:17px/1.6 system-ui,sans-serif}
+main,header,footer{width:min(1140px,91%);margin:auto}
+header,footer,nav,.brand{display:flex;align-items:center;justify-content:space-between;gap:22px}
+header,footer{padding:22px 0}
+.brand{gap:12px;color:#fff;font-weight:750}
+.brand img{border-radius:13px}
+a{color:var(--mint);text-underline-offset:4px}
+header a,.button{text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:5px}
+.hero{background:linear-gradient(90deg,#00181df5 4%,#00181db5 39%,transparent 70%),url(queen.webp) center/cover;border-radius:26px;padding:clamp(26px,5vw,72px);border:1px solid #205452}
+h1,h2,h3{font:normal clamp(34px,4vw,55px)/1.04 Lilita,system-ui;margin:.65em 0 .4em}
+h1{font-size:clamp(54px,7.5vw,102px);margin:.2em 0;line-height:.92}
+h1 span{color:var(--amber);display:block}
+p{color:#c8dedd;max-width:67ch}
+.hero p{max-width:420px;margin-bottom:30px}
+small{font-weight:800;color:var(--mint);text-transform:uppercase;letter-spacing:2px;font-size:13px}
+.button{background:var(--amber);color:#251700;font-weight:850;padding:13px 24px;border-radius:13px;display:inline-block}
+section+section{padding-top:42px}
+.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.gallery img{display:block;width:100%;height:auto;border:1px solid #28635f;border-radius:16px}
+.columns{display:grid;gap:32px;grid-template-columns:repeat(3,1fr)}
+h3,.policy h2{font-size:28px;color:var(--amber)}
+.policy{max-width:760px;padding:32px 0}
+.policy h1{font-size:56px}
+.policy h2{margin-top:1.5em}
+.policy p{max-width:none}
+footer{border-top:1px solid #205452;margin-top:42px;font-size:15px;flex-wrap:wrap}
+@media(max-width:760px){
+header,nav,footer{gap:12px;font-size:14px}
+.hero{padding:26px 20px 230px;background:linear-gradient(180deg,#03262b 0%,#03262b 53%,transparent 75%),url(queen.webp) bottom right/auto 52% no-repeat}
+.hero p{margin-bottom:16px}
+.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.gallery a{flex:0 0 69%;scroll-snap-align:start}
+.columns{grid-template-columns:1fr;gap:0}
+header nav a:first-child{display:none}
+}
