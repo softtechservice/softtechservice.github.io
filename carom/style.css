@@ -11,7 +11,7 @@ a{color:var(--mint);text-underline-offset:4px}
 header a,.button{text-decoration:none}
 a:hover{text-decoration:underline}
 a:focus-visible{outline:3px solid var(--amber);outline-offset:5px}
-.hero{background:linear-gradient(90deg,#00181df5 4%,#00181db5 39%,transparent 70%),url(queen.webp) center/cover;border-radius:26px;padding:clamp(26px,5vw,72px);border:1px solid #205452}
+.hero{background:linear-gradient(90deg,#00181df5 4%,#00181db5 39%,transparent 70%),url(queen.jpg) center/cover;border-radius:26px;padding:clamp(26px,5vw,72px);border:1px solid #205452}
 h1,h2,h3{font:normal clamp(34px,4vw,55px)/1.04 Lilita,system-ui;margin:.65em 0 .4em}
 h1{font-size:clamp(54px,7.5vw,102px);margin:.2em 0;line-height:.92}
 h1 span{color:var(--amber);display:block}
@@ -31,7 +31,7 @@ h3,.policy h2{font-size:28px;color:var(--amber)}
 footer{border-top:1px solid #205452;margin-top:42px;font-size:15px;flex-wrap:wrap}
 @media(max-width:760px){
 header,nav,footer{gap:12px;font-size:14px}
-.hero{padding:26px 20px 230px;background:linear-gradient(180deg,#03262b 0%,#03262b 53%,transparent 75%),url(queen.webp) bottom right/auto 52% no-repeat}
+.hero{padding:26px 20px 230px;background:linear-gradient(180deg,#03262b 0%,#03262b 53%,transparent 75%),url(queen.jpg) bottom right/auto 52% no-repeat}
 .hero p{margin-bottom:16px}
 .gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
 .gallery a{flex:0 0 69%;scroll-snap-align:start}
